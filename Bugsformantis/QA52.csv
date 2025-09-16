@@ -1,0 +1,11 @@
+﻿Id,Project,Reporter,Assigned To,Priority,Severity,Reproducibility,Product Version,Category,Date Submitted,OS,OS Version,Platform,View Status,Updated,Summary,Status,Resolution,Fixed in Version
+0003767,QA52,Maria,ai_ivanov,normal,major,always,,General,2025-09-16,,139.0.7258.157,Google Chromе,public,2025-09-16,"Посилання ""Deloitte"" в body сайту є видалене або не вірно вказане.",assigned,open,
+0003766,QA52,Maria,ai_ivanov,high,major,always,,General,2025-09-16,,139.0.7258.157,Google Chromе,public,2025-09-16,"Відсутнє зображення/відео в боді сайту  до розділу  ""3D-конфигуратор авто"".",assigned,open,
+0003765,QA52,Maria,ai_ivanov,normal,minor,always,,General,2025-09-16,,139.0.7258.157,Google Chromе,public,2025-09-16,Посилання в розділі 10.3 є не клікабельним.,assigned,open,
+0003764,QA52,Maria,ai_ivanov,low,trivial,always,,General,2025-09-16,,139.0.7258.157,Google Chromе,public,2025-09-16,"Назва ""Карта сайта"" у футері сайту не відповідає українській локалізації.",assigned,open,
+0003693,QA52,Maria,ai_ivanov,high,minor,always,,General,2025-09-05,,139.0.7258.157,Google Chrome,public,2025-09-05,"Відкривається заблокована сторінка при переході на референс  додатка ""Speakhunt bot"" в body сайту.",assigned,open,
+0003692,QA52,Maria,ai_ivanov,high,major,always,,General,2025-09-05,,,,public,2025-09-05,"Не завантажується відео до розділу ""Carveli"" в body сайту.",assigned,open,
+0003690,QA52,Maria,ai_ivanov,low,trivial,always,,General,2025-09-05,,139.0.7258.157,Google Chrome,public,2025-09-05,Назва статті відображається рос. мовою при встановленій українській  локалізації вф body сайту.,assigned,open,
+0003679,QA52,Maria,ai_ivanov,normal,minor,always,,General,2025-09-04,,139.0.7258.157,Google Chrome ,public,2025-09-04,Не відображається зображення для  додатка інтернет-магазину у body сайту.,assigned,open,
+0003678,QA52,Maria,ai_ivanov,high,minor,always,,General,2025-09-04,,139.0.7258.157,Google Chrome ,public,2025-09-04,"При натискані на кнопку ""Вайбер"" у футері сайту, відкривається заблокована сторінка.",assigned,open,
+0003677,QA52,Maria,ai_ivanov,high,trivial,always,,General,2025-09-04,,139.0.7258.157,Google Chrome ,public,2025-09-04,Відсутні зображення двох логотипів в body сайта.,assigned,open,
